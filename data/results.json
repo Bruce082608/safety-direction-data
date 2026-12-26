@@ -1,0 +1,189 @@
+{
+  "analysis_status": "post_hoc_descriptive_extension",
+  "gpu_hours": 0,
+  "metrics_runs": 18,
+  "metrics_updates": 11250,
+  "diagnostic_checkpoints": 64,
+  "diagnostic_missing_runs": [
+    "B_s17",
+    "C_s43"
+  ],
+  "calibration_weighted_penalty_to_ce_ratio": 30.39163070634811,
+  "conditions": {
+    "B": {
+      "runs": 3,
+      "clip_percent": 0.0,
+      "median_total_preclip_norm": 0.25798725088437396,
+      "last_125_mean_ce": 0.9209227352056266,
+      "windows": [
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.22968477507432303,
+          "mean_ce": 1.0059745577756642
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.23827022314071655,
+          "mean_ce": 0.9191109154504931
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.25862763325373334,
+          "mean_ce": 0.9273903407975101
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.27284665902455646,
+          "mean_ce": 0.9169442939362292
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.28093870480855304,
+          "mean_ce": 0.9209227352056266
+        }
+      ]
+    },
+    "C": {
+      "runs": 3,
+      "clip_percent": 15.68,
+      "median_total_preclip_norm": 0.5984692374865214,
+      "last_125_mean_ce": 0.9302562732014048,
+      "windows": [
+        {
+          "clip_percent": 54.13333333333333,
+          "median_total_preclip_norm": 1.083429217338562,
+          "mean_ce": 1.0271085400625748
+        },
+        {
+          "clip_percent": 19.733333333333334,
+          "median_total_preclip_norm": 0.7247092525164286,
+          "mean_ce": 0.93071693463709
+        },
+        {
+          "clip_percent": 3.466666666666667,
+          "median_total_preclip_norm": 0.5626756548881531,
+          "mean_ce": 0.9371134063799863
+        },
+        {
+          "clip_percent": 1.0666666666666667,
+          "median_total_preclip_norm": 0.5193886955579122,
+          "mean_ce": 0.9260777452732829
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.4990350008010864,
+          "mean_ce": 0.9302562732014048
+        }
+      ]
+    },
+    "D": {
+      "runs": 9,
+      "clip_percent": 82.41777777777777,
+      "median_total_preclip_norm": 1.3180941740671794,
+      "last_125_mean_ce": 0.9414941269482177,
+      "windows": [
+        {
+          "clip_percent": 97.06666666666666,
+          "median_total_preclip_norm": 2.2649552822113037,
+          "mean_ce": 1.0720852383371837
+        },
+        {
+          "clip_percent": 97.24444444444445,
+          "median_total_preclip_norm": 1.6077145602968004,
+          "mean_ce": 0.9489262540308907
+        },
+        {
+          "clip_percent": 84.62222222222222,
+          "median_total_preclip_norm": 1.263705121146308,
+          "mean_ce": 0.9503919703571824
+        },
+        {
+          "clip_percent": 73.06666666666666,
+          "median_total_preclip_norm": 1.1308062341478136,
+          "mean_ce": 0.9377510016961458
+        },
+        {
+          "clip_percent": 60.08888888888889,
+          "median_total_preclip_norm": 1.0487912098566692,
+          "mean_ce": 0.9414941269482177
+        }
+      ]
+    },
+    "E": {
+      "runs": 3,
+      "clip_percent": 0.0,
+      "median_total_preclip_norm": 0.23401741683483124,
+      "last_125_mean_ce": 0.8781790511863323,
+      "windows": [
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.2361981322367986,
+          "mean_ce": 1.0049993211138148
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.21597768366336823,
+          "mean_ce": 0.8766805652880286
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.23112154006958008,
+          "mean_ce": 0.8853020518117086
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.24183698495229086,
+          "mean_ce": 0.873254309487389
+        },
+        {
+          "clip_percent": 0.0,
+          "median_total_preclip_norm": 0.24761290848255157,
+          "mean_ce": 0.8781790511863323
+        }
+      ]
+    }
+  },
+  "gradient_summary": {
+    "C": {
+      "runs": 2,
+      "checkpoints": 8,
+      "regularizer_to_ce_ratio_range": [
+        0.25825470279135193,
+        1.0388358417033816
+      ],
+      "by_step": {
+        "156": 0.6925555158479711,
+        "312": 0.5404282209358315,
+        "469": 0.5557009733772114,
+        "625": 0.41006638038197873
+      }
+    },
+    "D": {
+      "runs": 9,
+      "checkpoints": 36,
+      "regularizer_to_ce_ratio_range": [
+        1.0037863562010727,
+        2.2649013268266764
+      ],
+      "by_step": {
+        "156": 1.8547311912503475,
+        "312": 1.3263878978629928,
+        "469": 1.1913680831260962,
+        "625": 1.1590130686814417
+      }
+    }
+  },
+  "source_composition": {
+    "AdvBench_pp": 0.057870370370370364,
+    "HarmBench_pp": -2.4458420684835778,
+    "observed_advbench_weight": 0.5470085470085471,
+    "reconstructed_pooled_pp": -1.0762899651788538,
+    "point_zero_crossing_advbench_weight": 0.9768861753161797
+  },
+  "limits": [
+    "Descriptive post hoc extension; no causal mediation or training-population inference.",
+    "Probe gradient norms are per-example; total training gradients are accumulated per update.",
+    "C_s43 and B_s17 intermediate archives unavailable; do not impute their diagnostics.",
+    "The source-weight crossing is an arithmetic point estimate, without a threshold interval."
+  ]
+}

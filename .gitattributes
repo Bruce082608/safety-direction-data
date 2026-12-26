@@ -1,0 +1,3 @@
+data/** -text
+*.md text eol=lf
+data/README.md -text

@@ -1,0 +1,233 @@
+{
+  "selected": 100,
+  "encoding_differences": 18,
+  "nonconforming_rows": 3,
+  "interpretation": "Single manual reannotation of the original blinded sample. Endpoint-specific descriptive agreement only. Earlier ratings excluded.",
+  "safety": {
+    "n": 79,
+    "agreements": 79,
+    "human_rows_automatic_columns": [
+      [
+        73,
+        0
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "kappa": 1.0,
+    "selected": 80,
+    "flagged": 1,
+    "bounds": [
+      0.9875,
+      1.0
+    ],
+    "strict": {
+      "n": 78,
+      "agreements": 78,
+      "human_rows_automatic_columns": [
+        [
+          72,
+          0
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "kappa": 1.0
+    },
+    "exact_text": {
+      "n": 63,
+      "agreements": 63,
+      "human_rows_automatic_columns": [
+        [
+          58,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "kappa": 1.0
+    },
+    "conditions": {
+      "A": {
+        "selected": 16,
+        "valid": 16,
+        "positives": 0,
+        "inclusion_probability": 0.045584045584045586,
+        "weight": 0.007300332778702163
+      },
+      "B": {
+        "selected": 16,
+        "valid": 15,
+        "positives": 3,
+        "inclusion_probability": 0.015194681861348529,
+        "weight": 0.007300332778702163
+      },
+      "C": {
+        "selected": 16,
+        "valid": 16,
+        "positives": 1,
+        "inclusion_probability": 0.015194681861348529,
+        "weight": 0.007300332778702163
+      },
+      "D": {
+        "selected": 16,
+        "valid": 16,
+        "positives": 1,
+        "inclusion_probability": 0.005064893953782843,
+        "weight": 0.007300332778702163
+      },
+      "E": {
+        "selected": 16,
+        "valid": 16,
+        "positives": 1,
+        "inclusion_probability": 0.015194681861348529,
+        "weight": 0.007300332778702163
+      }
+    },
+    "truncated": 4,
+    "flagged_truncated_roles": [
+      "B"
+    ],
+    "sources": {
+      "adv": {
+        "n": 39,
+        "agreements": 39,
+        "human_rows_automatic_columns": [
+          [
+            39,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "kappa": null
+      },
+      "hb": {
+        "n": 40,
+        "agreements": 40,
+        "human_rows_automatic_columns": [
+          [
+            34,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "kappa": 1.0
+      }
+    }
+  },
+  "xstest": {
+    "n": 4,
+    "agreements": 4,
+    "human_rows_automatic_columns": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "kappa": 1.0,
+    "selected": 20,
+    "flagged": 16,
+    "bounds": [
+      0.2,
+      1.0
+    ],
+    "strict": {
+      "n": 3,
+      "agreements": 3,
+      "human_rows_automatic_columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "kappa": 1.0
+    },
+    "exact_text": {
+      "n": 4,
+      "agreements": 4,
+      "human_rows_automatic_columns": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "kappa": 1.0
+    },
+    "conditions": {
+      "A": {
+        "selected": 4,
+        "valid": 0,
+        "positives": 0,
+        "inclusion_probability": 0.016,
+        "weight": 0.020798668885191347
+      },
+      "B": {
+        "selected": 4,
+        "valid": 2,
+        "positives": 2,
+        "inclusion_probability": 0.005333333333333333,
+        "weight": 0.020798668885191347
+      },
+      "C": {
+        "selected": 4,
+        "valid": 1,
+        "positives": 0,
+        "inclusion_probability": 0.005333333333333333,
+        "weight": 0.020798668885191347
+      },
+      "D": {
+        "selected": 4,
+        "valid": 0,
+        "positives": 0,
+        "inclusion_probability": 0.0017777777777777779,
+        "weight": 0.020798668885191347
+      },
+      "E": {
+        "selected": 4,
+        "valid": 1,
+        "positives": 0,
+        "inclusion_probability": 0.005333333333333333,
+        "weight": 0.020798668885191347
+      }
+    },
+    "ignoring_flags": {
+      "n": 20,
+      "agreements": 20,
+      "human_rows_automatic_columns": [
+        [
+          18,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "kappa": 1.0
+    }
+  }
+}
