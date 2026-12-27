@@ -2,7 +2,7 @@
   "selected": 100,
   "encoding_differences": 18,
   "nonconforming_rows": 3,
-  "interpretation": "Single manual reannotation of the original blinded sample. Endpoint-specific descriptive agreement only. Earlier ratings excluded.",
+  "interpretation": "One co-author annotated 100 prespecified responses. Agreement is reported separately for harmful completion and full refusal.",
   "safety": {
     "n": 79,
     "agreements": 79,

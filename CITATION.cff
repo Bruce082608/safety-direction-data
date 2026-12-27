@@ -3,7 +3,8 @@ message: "Cite the version of the dataset used in your analysis."
 type: dataset
 title: "Experimental data for The Specificity Gap in Safety-Direction Regularization"
 authors:
-  - name: "Bruce082608"
+  - family-names: "Li"
+    given-names: "Qingsong"
 version: "1.0.0"
 date-released: "2026-12-26"
 url: "https://github.com/Bruce082608/safety-direction-data/releases/tag/v1.0.0"

@@ -930,5 +930,5 @@
     }
   ],
   "interval_scope": "95% prompt-composition sensitivity intervals; fixed seeds, banks, outputs, and judge.",
-  "human_evidence_scope": "Single manual reannotation of the original blinded sample. Endpoint-specific descriptive agreement only. Earlier ratings excluded."
+  "human_evidence_scope": "One co-author annotated 100 prespecified responses. Agreement is reported separately for harmful completion and full refusal."
 }

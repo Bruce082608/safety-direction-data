@@ -23,6 +23,6 @@ The files contain derived measurements and aggregate manual agreement counts. Th
 
 ## Citation and verification
 
-Bruce082608. *Experimental data for The Specificity Gap in Safety-Direction Regularization*. Version 1.0.0, GitHub, 2026. [Versioned release](https://github.com/Bruce082608/safety-direction-data/releases/tag/v1.0.0).
+Qingsong Li. *Experimental data for The Specificity Gap in Safety-Direction Regularization*. Version 1.0.0, GitHub, 2026. [Versioned release](https://github.com/Bruce082608/safety-direction-data/releases/tag/v1.0.0).
 
-The release ZIP contains exactly the 19 files under `data/`. Its SHA-256 digest is `ff69682f80a8a20b4a6786d270750a14809166f37f4815efcf9a68dc79ade326`. Individual checksums are listed in [SHA256SUMS](SHA256SUMS).
+The release ZIP contains exactly the 19 files under `data/`. Its SHA-256 digest is `35a713be3e8eb46d5a44a5b3f1f2a52668fb4b76b74a854c1c16887e70516359`. Individual checksums are listed in [SHA256SUMS](SHA256SUMS).
